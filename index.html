@@ -1,0 +1,1902 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Neelendra Neelam — Portfolio</title>
+
+  <!-- Open Graph / Link Preview Meta Tags -->
+  <meta name="description" content="B.Tech CSE (IoT) at SVIT '28 · Full-Stack & AI Developer · Google Student Ambassador '26 (#498 National Rank). Open to 2027 SWE & AI internships." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Neelendra Neelam — Full-Stack & AI Developer" />
+  <meta property="og:description" content="Explore projects (AttendX, Astro-Drift, VEX Studio, Neo-Pulse), GSA '26 leadership, and verified Google Cloud credentials." />
+  <meta property="og:site_name" content="Neelendra Neelam" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Neelendra Neelam — Portfolio" />
+  <meta name="twitter:description" content="B.Tech CSE (IoT) at SVIT '28 · Full-Stack & AI Developer · Google Student Ambassador '26." />
+
+  <!-- Custom Inline SVG Sparkle Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='28' y2='28' gradientUnits='userSpaceOnUse'%3E%3Cstop offset='0%25' stop-color='%231D4ED8'/%3E%3Cstop offset='50%25' stop-color='%239333EA'/%3E%3Cstop offset='100%25' stop-color='%23DB2777'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M14 2C14.8 9.2 18.8 13.2 26 14C18.8 14.8 14.8 18.8 14 26C13.2 18.8 9.2 14.8 2 14C9.2 13.2 13.2 9.2 14 2Z' fill='url(%23g)'/%3E%3C/svg%3E" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    :root,
+    [data-theme="light"] {
+      --bg: #FFFFFF;
+      --surface: #F0F4F9;
+      --surface-hover: #E6EDF6;
+      --surface-subtle: rgba(15, 23, 42, 0.04);
+      --border: rgba(15, 23, 42, 0.09);
+      --border-hover: rgba(37, 99, 235, 0.34);
+      --border-shimmer-1: rgba(37, 99, 235, 0.65);
+      --border-shimmer-2: rgba(147, 51, 234, 0.45);
+      --text-primary: #1F1F1F;
+      --text-secondary: #444746;
+      --text-muted: #5F6368;
+      --nav-bg: rgba(255, 255, 255, 0.86);
+      --pill-bg: #E3EAF3;
+      --btn-primary-bg: #1F1F1F;
+      --btn-primary-text: #FFFFFF;
+      --accent-blue: #1A73E8;
+      --accent-purple: #7C3AED;
+      --focus-ring: #1A73E8;
+      --focus-glow: rgba(26, 115, 232, 0.22);
+      --spotlight: rgba(37, 99, 235, 0.075);
+      --wave-opacity: 0.26;
+      --ring-color: rgba(37, 99, 235, 0.07);
+      --name-grad: linear-gradient(92deg, #1D4ED8 0%, #4F46E5 22%, #9333EA 46%, #DB2777 70%, #0EA5E9 90%, #1D4ED8 100%);
+      --sparkle-alpha: 0.68;
+      --sparkle-halo: 0.22;
+      --cmd-bg: rgba(255, 255, 255, 0.95);
+      --cmd-active: rgba(37, 99, 235, 0.10);
+    }
+
+    [data-theme="dark"] {
+      --bg: #131314;
+      --surface: #1E1F20;
+      --surface-hover: #26282B;
+      --surface-subtle: rgba(255, 255, 255, 0.04);
+      --border: rgba(255, 255, 255, 0.09);
+      --border-hover: rgba(138, 180, 248, 0.36);
+      --border-shimmer-1: rgba(138, 180, 248, 0.72);
+      --border-shimmer-2: rgba(197, 138, 249, 0.5);
+      --text-primary: #F1F3F4;
+      --text-secondary: #C4C7C5;
+      --text-muted: #8E918F;
+      --nav-bg: rgba(19, 19, 20, 0.82);
+      --pill-bg: #282A2C;
+      --btn-primary-bg: #E8EAED;
+      --btn-primary-text: #131314;
+      --accent-blue: #8AB4F8;
+      --accent-purple: #C58AF9;
+      --focus-ring: #8AB4F8;
+      --focus-glow: rgba(138, 180, 248, 0.25);
+      --spotlight: rgba(138, 180, 248, 0.10);
+      --wave-opacity: 0.34;
+      --ring-color: rgba(138, 180, 248, 0.07);
+      --name-grad: linear-gradient(92deg, #60A5FA 0%, #818CF8 22%, #C084FC 46%, #F472B6 70%, #38BDF8 90%, #60A5FA 100%);
+      --sparkle-alpha: 0.78;
+      --sparkle-halo: 0.28;
+      --cmd-bg: rgba(30, 31, 32, 0.96);
+      --cmd-active: rgba(138, 180, 248, 0.14);
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text-primary);
+      overflow-x: hidden;
+      transition: background-color 0.35s ease, color 0.35s ease;
+    }
+
+    .text-main { color: var(--text-primary); }
+    .text-sub { color: var(--text-secondary); }
+    .text-muted { color: var(--text-muted); }
+    .text-accent { color: var(--accent-blue); }
+
+    /* Crisp Keyboard-Only Focus Rings (never shown on mouse click) */
+    a:focus-visible,
+    button:focus-visible,
+    [tabindex]:focus-visible {
+      outline: 2px solid var(--focus-ring);
+      outline-offset: 3px;
+      box-shadow: 0 0 0 5px var(--focus-glow);
+    }
+    input:focus-visible {
+      outline: none;
+    }
+
+    /* Top Gemini Gradient Scroll Bar */
+    #scroll-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 2.5px;
+      width: 0%;
+      z-index: 100;
+      background: linear-gradient(90deg, #1D4ED8, #9333EA, #DB2777, #0EA5E9);
+    }
+
+    /* Flowing Gemini Color Waves + Minimal Parallax Background */
+    .waves-wrap {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    .parallax-layer {
+      will-change: transform;
+      transform: translate3d(0, 0, 0);
+    }
+
+    .aurora-glow {
+      position: absolute;
+      top: -190px;
+      left: 50%;
+      margin-left: -550px;
+      width: 1100px;
+      height: 520px;
+      border-radius: 9999px;
+      background: radial-gradient(ellipse at center,
+        rgba(37, 99, 235, 0.20) 0%,
+        rgba(147, 51, 234, 0.15) 42%,
+        rgba(219, 39, 119, 0.08) 68%,
+        transparent 80%
+      );
+      filter: blur(85px);
+    }
+
+    .geo-orb {
+      position: absolute;
+      border-radius: 9999px;
+      border: 1px solid var(--ring-color);
+    }
+    .geo-orb-1 { width: 340px; height: 340px; top: 26%; right: -120px; }
+    .geo-orb-2 { width: 240px; height: 240px; top: 62%; left: -80px; }
+
+    .wave-svg {
+      position: absolute;
+      left: -10%;
+      width: 120%;
+      opacity: var(--wave-opacity);
+      filter: blur(18px);
+    }
+    .wave-1 { top: 40px; height: 360px; }
+    .wave-2 { top: 120px; height: 380px; }
+
+    /* Silky 60 FPS Continuous Living Gemini Sparkle */
+    #living-sparkle-stage {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 140px;
+      height: 140px;
+      margin-left: -70px;
+      margin-top: -70px;
+      z-index: 2;
+      pointer-events: auto;
+      cursor: pointer;
+      user-select: none;
+      -webkit-user-select: none;
+      will-change: transform;
+      opacity: var(--sparkle-alpha);
+      transition: opacity 0.3s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+    #living-sparkle-stage:hover {
+      opacity: 0.96;
+    }
+    @media (max-width: 1150px) {
+      #living-sparkle-stage {
+        width: 96px;
+        height: 96px;
+        margin-left: -48px;
+        margin-top: -48px;
+        opacity: calc(var(--sparkle-alpha) * 0.45);
+        pointer-events: none;
+      }
+    }
+
+    #sparkle-halo {
+      position: absolute;
+      inset: 14px;
+      border-radius: 9999px;
+      filter: blur(24px);
+      opacity: var(--sparkle-halo);
+      pointer-events: none;
+      will-change: background;
+    }
+
+    /* Synchronized Elastic Ripple Rings (Page + Navbar Sparkles) */
+    #sparkle-ripple,
+    #nav-spark-ripple {
+      position: absolute;
+      border-radius: 9999px;
+      border: 1.5px solid #6366F1;
+      opacity: 0;
+      transform: scale(0.4);
+      pointer-events: none;
+    }
+    #sparkle-ripple { inset: 24px; }
+    #nav-spark-ripple { inset: -4px; }
+
+    #sparkle-ripple.burst,
+    #nav-spark-ripple.burst {
+      animation: rippleOut 0.72s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    @keyframes rippleOut {
+      0% { opacity: 0.78; transform: scale(0.45); }
+      100% { opacity: 0; transform: scale(1.78); }
+    }
+
+    /* Upgraded Multi-Tone Flowing Name Gradient */
+    .name-gradient {
+      display: inline-block;
+      background: var(--name-grad);
+      background-size: 170% auto;
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: nameFlow 7s ease-in-out infinite;
+    }
+    @keyframes nameFlow {
+      0%, 100% { background-position: 0% center; }
+      50% { background-position: 100% center; }
+    }
+
+    /* Minimal Elevated Cards with Soft Spotlight & 1px Frosted Border Shimmer */
+    .surface-card {
+      position: relative;
+      z-index: 1;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      overflow: hidden;
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+                  border-color 0.25s ease,
+                  background-color 0.25s ease,
+                  box-shadow 0.3s ease;
+    }
+    .surface-card:hover {
+      border-color: var(--border-hover);
+      background-color: var(--surface-hover);
+      transform: translateY(-3px);
+      box-shadow: 0 14px 34px -16px rgba(37, 99, 235, 0.22);
+    }
+
+    /* Soft inner spotlight */
+    .spotlight::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      opacity: 0;
+      transition: opacity 0.35s ease;
+      pointer-events: none;
+      background: radial-gradient(
+        380px circle at var(--mx, 50%) var(--my, 50%),
+        var(--spotlight),
+        transparent 50%
+      );
+    }
+    .spotlight:hover::before { opacity: 1; }
+
+    /* Subtle 1px cursor-tracking frosted border shimmer */
+    .spotlight::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      padding: 1px;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.35s ease;
+      background: radial-gradient(
+        240px circle at var(--mx, 50%) var(--my, 50%),
+        var(--border-shimmer-1),
+        var(--border-shimmer-2) 45%,
+        transparent 75%
+      );
+      -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+      -webkit-mask-composite: xor;
+      mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+      mask-composite: exclude;
+    }
+    .spotlight:hover::after { opacity: 1; }
+
+    /* Pills & buttons */
+    .pill {
+      background-color: var(--pill-bg);
+      color: var(--text-secondary);
+      border: 1px solid var(--border);
+    }
+    .btn-primary {
+      background-color: var(--btn-primary-bg);
+      color: var(--btn-primary-text);
+    }
+    .btn-secondary {
+      background-color: var(--surface);
+      color: var(--text-primary);
+      border: 1px solid var(--border);
+    }
+    .btn-secondary:hover {
+      border-color: var(--border-hover);
+      background-color: var(--surface-hover);
+    }
+
+    /* Active nav scroll-spy state */
+    .nav-link {
+      position: relative;
+      padding: 4px 0;
+      transition: color 0.2s ease;
+    }
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -2px;
+      height: 1.5px;
+      border-radius: 9999px;
+      background: linear-gradient(90deg, #1D4ED8, #9333EA, #DB2777);
+      transform: scaleX(0);
+      transform-origin: center;
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .nav-link.active {
+      color: var(--text-primary);
+      font-weight: 500;
+    }
+    .nav-link.active::after {
+      transform: scaleX(1);
+    }
+
+    /* Fluid scroll-merge section divider */
+    .merge-beam {
+      height: 1px;
+      width: 100%;
+      background: linear-gradient(90deg, transparent, rgba(37, 99, 235, 0.4), rgba(147, 51, 234, 0.4), rgba(219, 39, 119, 0.3), transparent);
+      transform-origin: center;
+    }
+    @supports (animation-timeline: view()) {
+      .merge-beam {
+        animation: beamExpand linear both;
+        animation-timeline: view();
+        animation-range: entry 0% cover 35%;
+      }
+      .section-header-morph {
+        animation: headerMorph linear both;
+        animation-timeline: view();
+        animation-range: entry 0% cover 28%;
+      }
+    }
+    @keyframes beamExpand {
+      from { transform: scaleX(0.18); opacity: 0.1; }
+      to { transform: scaleX(1); opacity: 1; }
+    }
+    @keyframes headerMorph {
+      from { transform: translateY(22px) scale(0.97); opacity: 0.3; }
+      to { transform: translateY(0) scale(1); opacity: 1; }
+    }
+
+    /* Scroll reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Hero entrance */
+    .hero-in {
+      opacity: 0;
+      transform: translateY(14px);
+      animation: heroFade 0.75s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    @keyframes heroFade {
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Status dot */
+    .status-dot { position: relative; display: inline-flex; width: 7px; height: 7px; }
+    .status-dot span:first-child {
+      position: absolute; inset: 0; border-radius: 9999px; background: #2563EB; opacity: 0.7;
+      animation: ping 1.8s cubic-bezier(0, 0, 0.2, 1) infinite;
+    }
+    .status-dot span:last-child { position: relative; width: 7px; height: 7px; border-radius: 9999px; background: #2563EB; }
+    @keyframes ping { 75%, 100% { transform: scale(2.3); opacity: 0; } }
+
+    /* Command Palette */
+    #cmd-overlay {
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.18s ease;
+    }
+    #cmd-overlay.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+    #cmd-box {
+      background-color: var(--cmd-bg);
+      border: 1px solid var(--border);
+      transform: translateY(-8px) scale(0.98);
+      transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    #cmd-overlay.open #cmd-box {
+      transform: translateY(0) scale(1);
+    }
+    .cmd-item {
+      transition: background-color 0.14s ease, color 0.14s ease;
+    }
+    .cmd-item.selected,
+    .cmd-item:hover {
+      background-color: var(--cmd-active);
+    }
+    .kbd-chip {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 10px;
+      padding: 2px 6px;
+      border-radius: 6px;
+      background-color: var(--surface-subtle);
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+      .reveal { opacity: 1; transform: none; }
+      .parallax-layer { transform: none !important; }
+    }
+  </style>
+</head>
+<body class="font-sans antialiased">
+  <div id="scroll-progress"></div>
+
+  <!-- Soft Gemini Color Waves & Minimal Scroll-Parallax Layers -->
+  <div class="waves-wrap" aria-hidden="true">
+    <div id="px-aurora" class="aurora-glow parallax-layer"></div>
+    <div id="px-orb1" class="geo-orb geo-orb-1 parallax-layer"></div>
+    <div id="px-orb2" class="geo-orb geo-orb-2 parallax-layer"></div>
+    <svg id="px-wave1" class="wave-svg wave-1 parallax-layer" viewBox="0 0 1440 360" fill="none" preserveAspectRatio="none">
+      <defs>
+        <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+          <stop offset="0%" stop-color="#2563EB" stop-opacity="0" />
+          <stop offset="28%" stop-color="#3B82F6" stop-opacity="0.6" />
+          <stop offset="56%" stop-color="#9333EA" stop-opacity="0.6" />
+          <stop offset="82%" stop-color="#DB2777" stop-opacity="0.45" />
+          <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0" />
+        </linearGradient>
+      </defs>
+      <path d="M0,180 C240,80 480,280 760,170 C1040,60 1240,240 1440,140 L1440,260 C1200,320 960,150 720,240 C460,330 220,170 0,250 Z" fill="url(#waveGrad1)" />
+    </svg>
+    <svg id="px-wave2" class="wave-svg wave-2 parallax-layer" viewBox="0 0 1440 360" fill="none" preserveAspectRatio="none">
+      <defs>
+        <linearGradient id="waveGrad2" x1="100%" y1="0%" x2="0%" y2="0%">
+          <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+          <stop offset="30%" stop-color="#60A5FA" stop-opacity="0.48" />
+          <stop offset="65%" stop-color="#8B5CF6" stop-opacity="0.52" />
+          <stop offset="100%" stop-color="#EC4899" stop-opacity="0" />
+        </linearGradient>
+      </defs>
+      <path d="M0,210 C300,290 560,90 860,200 C1120,295 1300,120 1440,190 L1440,290 C1220,220 980,340 720,255 C440,160 220,310 0,270 Z" fill="url(#waveGrad2)" />
+    </svg>
+  </div>
+
+  <!-- Continuous 60 FPS Sleek Living Gemini Sparkle (1:1 Twin with Navbar Sparkle) -->
+  <div id="living-sparkle-stage" title="Click to pulse both sparkles" onmousedown="event.preventDefault()" onclick="triggerSparkleBurst()">
+    <div id="sparkle-halo"></div>
+    <div id="sparkle-ripple"></div>
+    <svg class="relative h-full w-full overflow-visible" viewBox="0 0 100 100" fill="none">
+      <defs>
+        <linearGradient id="livingGrad" x1="10" y1="10" x2="90" y2="90" gradientUnits="userSpaceOnUse">
+          <stop id="lg-stop-1" offset="0%" stop-color="#1D4ED8" />
+          <stop id="lg-stop-2" offset="52%" stop-color="#9333EA" />
+          <stop id="lg-stop-3" offset="100%" stop-color="#DB2777" />
+        </linearGradient>
+        <linearGradient id="innerShine" x1="20" y1="15" x2="80" y2="85" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.72" />
+          <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.08" />
+        </linearGradient>
+      </defs>
+
+      <!-- 3 Orbiting Satellite Micro-Sparkles -->
+      <path id="sat-0" fill="url(#livingGrad)" opacity="0" d="M 50 41 C 51 47 53 49 59 50 C 53 51 51 53 50 59 C 49 53 47 51 41 50 C 47 49 49 47 50 41 Z" />
+      <path id="sat-1" fill="url(#livingGrad)" opacity="0" d="M 50 42 C 51 47 53 49 58 50 C 53 51 51 53 50 58 C 49 53 47 51 42 50 C 47 49 49 47 50 42 Z" />
+      <path id="sat-2" fill="url(#livingGrad)" opacity="0" d="M 50 43 C 51 48 52 49 57 50 C 52 51 51 52 50 57 C 49 52 48 51 43 50 C 48 49 49 48 50 43 Z" />
+
+      <!-- Main Parametric Crystalline Star -->
+      <path id="living-core" fill="url(#livingGrad)" stroke="rgba(255,255,255,0.45)" stroke-width="0.85" d="" />
+      <!-- Counter-rotating Specular Glass Star -->
+      <path id="living-inner" fill="url(#innerShine)" d="" />
+    </svg>
+  </div>
+
+  <!-- Cmd+K / Ctrl+K Command Palette -->
+  <div id="cmd-overlay" class="fixed inset-0 z-[120] flex items-start justify-center bg-black/55 px-4 pt-[12vh] backdrop-blur-sm" onclick="closeCmdPalette()">
+    <div id="cmd-box" class="w-full max-w-lg overflow-hidden rounded-3xl shadow-2xl backdrop-blur-2xl" onclick="event.stopPropagation()">
+      <div class="flex items-center gap-3 border-b px-4 py-3.5" style="border-color: var(--border);">
+        <svg class="h-4 w-4 shrink-0 text-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" />
+        </svg>
+        <input
+          id="cmd-input"
+          type="text"
+          autocomplete="off"
+          placeholder="Type a command, project, or link..."
+          class="w-full bg-transparent text-sm text-main placeholder:text-muted focus:outline-none"
+        />
+        <span class="kbd-chip">ESC</span>
+      </div>
+
+      <div id="cmd-list" class="max-h-[55vh] overflow-y-auto p-2"></div>
+
+      <div class="flex items-center justify-between border-t px-4 py-2.5 text-[11px] text-muted" style="border-color: var(--border);">
+        <div class="flex items-center gap-3">
+          <span class="inline-flex items-center gap-1"><span class="kbd-chip">&uarr;&darr;</span> Navigate</span>
+          <span class="inline-flex items-center gap-1"><span class="kbd-chip">&crarr;</span> Run</span>
+        </div>
+        <span>Neelendra Portfolio</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Copy Toast -->
+  <div id="toast" class="pointer-events-none fixed bottom-6 right-6 z-[110] translate-y-4 rounded-2xl border border-[#2563EB]/30 bg-[#1E1F20]/95 px-4 py-3 text-xs font-medium text-[#E8EAED] opacity-0 shadow-2xl backdrop-blur-xl transition-all duration-300">
+    Copied <span class="text-[#8AB4F8]">neelamneelendra@gmail.com</span> to clipboard
+  </div>
+
+  <!-- Image Lightbox Modal -->
+  <div id="image-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 p-4 backdrop-blur-md" onclick="closeModal()">
+    <div class="relative max-h-[90vh] max-w-md overflow-hidden rounded-3xl border border-white/15 bg-[#1E1F20] p-3.5 shadow-2xl" onclick="event.stopPropagation()">
+      <div class="mb-2.5 flex items-center justify-between px-1">
+        <span id="modal-caption" class="text-xs font-medium text-[#8AB4F8]">Proof</span>
+        <button type="button" onclick="closeModal()" class="rounded-full border border-white/15 bg-white/5 px-3 py-1 text-xs text-slate-200 transition hover:bg-white/10">
+          Close &times;
+        </button>
+      </div>
+      <img id="modal-img" src="" alt="" class="max-h-[78vh] w-full rounded-2xl bg-white object-contain" />
+    </div>
+  </div>
+
+  <!-- Project Case-Study Modal (with optional hidden-until-filled Screenshot Slot) -->
+  <div id="project-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 p-4 backdrop-blur-md" onclick="closeProjectModal()">
+    <div class="relative max-h-[88vh] w-full max-w-lg overflow-y-auto rounded-3xl border p-6 shadow-2xl" style="background-color: var(--surface); border-color: var(--border);" onclick="event.stopPropagation()">
+      <div class="flex items-start justify-between gap-4">
+        <div>
+          <span id="pm-badge" class="pill inline-block rounded-full px-2.5 py-0.5 text-[11px] font-medium">Project</span>
+          <h3 id="pm-title" class="mt-2 font-display text-2xl font-bold text-main">Project Title</h3>
+        </div>
+        <button type="button" onclick="closeProjectModal()" class="btn-secondary rounded-full px-3 py-1 text-xs transition">
+          Close &times;
+        </button>
+      </div>
+
+      <!-- Optional Screenshot Banner (automatically hidden when image is '') -->
+      <button id="pm-image-wrap" type="button" class="group mt-4 hidden w-full overflow-hidden rounded-2xl border transition hover:opacity-95" style="border-color: var(--border); background-color: var(--surface-subtle);" title="Click to view full screenshot">
+        <img id="pm-image" src="" alt="" class="max-h-56 w-full object-cover transition duration-300 group-hover:scale-[1.02]" />
+      </button>
+
+      <div class="mt-5 space-y-4 text-sm">
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-wider text-accent">Problem &amp; Goal</p>
+          <p id="pm-problem" class="mt-1.5 leading-relaxed text-sub"></p>
+        </div>
+
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-wider text-[#7C3AED]">Key Highlights</p>
+          <ul id="pm-highlights" class="mt-1.5 list-inside list-disc space-y-1 text-sub"></ul>
+        </div>
+
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-wider text-muted">Built With</p>
+          <div id="pm-stack" class="mt-2 flex flex-wrap gap-2 text-xs"></div>
+        </div>
+      </div>
+
+      <div class="mt-6 flex flex-wrap gap-3 border-t pt-5" style="border-color: var(--border);">
+        <a id="pm-live" href="#" target="_blank" rel="noopener" class="btn-primary hidden items-center gap-1.5 rounded-full px-5 py-2.5 text-xs font-semibold transition hover:opacity-90">
+          Live Demo &nearr;
+        </a>
+        <a id="pm-repo" href="#" target="_blank" rel="noopener" class="btn-secondary hidden items-center gap-1.5 rounded-full px-5 py-2.5 text-xs font-medium transition">
+          GitHub Repo &nearr;
+        </a>
+        <span id="pm-repo-soon" class="pill inline-flex items-center rounded-full px-4 py-2 text-xs text-muted">
+          GitHub Repo &mdash; Coming soon
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Wide, Balanced Minimal Navbar -->
+  <header class="sticky top-0 z-40 border-b backdrop-blur-xl transition-colors duration-300" style="background-color: var(--nav-bg); border-color: var(--border);">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-3.5 lg:px-10">
+      <div class="flex items-center gap-2.5">
+        <!-- 1:1 Synced Navbar Sparkle Button (Click to trigger dual pulse) -->
+        <button
+          id="nav-spark-btn"
+          type="button"
+          aria-label="Pulse synced Gemini sparkles"
+          title="Click to pulse both sparkles"
+          onmousedown="event.preventDefault()"
+          onclick="triggerSparkleBurst()"
+          class="relative flex h-7 w-7 select-none items-center justify-center rounded-full"
+        >
+          <span id="nav-spark-ripple"></span>
+          <svg id="nav-spark-svg" class="h-6 w-6 overflow-visible" viewBox="0 0 100 100" fill="none">
+            <defs>
+              <linearGradient id="sparkGrad" x1="10" y1="10" x2="90" y2="90" gradientUnits="userSpaceOnUse">
+                <stop id="ng-stop-1" offset="0%" stop-color="#1D4ED8" />
+                <stop id="ng-stop-2" offset="52%" stop-color="#9333EA" />
+                <stop id="ng-stop-3" offset="100%" stop-color="#DB2777" />
+              </linearGradient>
+              <linearGradient id="navInnerShine" x1="20" y1="15" x2="80" y2="85" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.72" />
+                <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.08" />
+              </linearGradient>
+            </defs>
+            <!-- Synced micro-dots echoing Skills split -->
+            <circle id="nav-sat-0" cx="50" cy="50" r="6" fill="url(#sparkGrad)" opacity="0" />
+            <circle id="nav-sat-1" cx="50" cy="50" r="5" fill="url(#sparkGrad)" opacity="0" />
+            <circle id="nav-sat-2" cx="50" cy="50" r="4.5" fill="url(#sparkGrad)" opacity="0" />
+            <!-- Exact 1:1 Mirror of Page Sparkle Core & Inner Glass Star -->
+            <path id="nav-spark-path" fill="url(#sparkGrad)" stroke="rgba(255,255,255,0.4)" stroke-width="1.2" d="M 50 10 C 52 38 62 48 90 50 C 62 52 52 62 50 90 C 48 62 38 52 10 50 C 38 48 48 38 50 10 Z" />
+            <path id="nav-spark-inner" fill="url(#navInnerShine)" d="" />
+          </svg>
+        </button>
+
+        <a href="#top" class="rounded-lg font-display text-lg font-semibold tracking-tight text-main">
+          Neelendra
+        </a>
+      </div>
+
+      <!-- Desktop Nav with Scroll-Spy & Cmd+K Button -->
+      <nav class="hidden items-center gap-6 text-sm text-sub md:flex">
+        <div class="flex items-center gap-6">
+          <a href="#projects" data-spy="projects" class="nav-link rounded-md hover:text-main">Projects</a>
+          <a href="#experience" data-spy="experience" class="nav-link rounded-md hover:text-main">Experience</a>
+          <a href="#credentials" data-spy="credentials" class="nav-link rounded-md hover:text-main">Credentials</a>
+          <a href="#skills" data-spy="skills" class="nav-link rounded-md hover:text-main">Skills</a>
+          <a href="resume.pdf" target="_blank" rel="noopener" class="rounded-md transition hover:text-main">Resume</a>
+        </div>
+
+        <div class="h-4 w-px" style="background-color: var(--border);"></div>
+
+        <div class="flex items-center gap-2.5">
+          <button type="button" onclick="openCmdPalette()" class="btn-secondary flex items-center gap-2 rounded-full px-3 py-1.5 text-xs text-muted transition hover:text-main" title="Open Command Palette">
+            <svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" />
+            </svg>
+            <span id="cmd-shortcut-label" class="font-mono text-[11px]">Ctrl K</span>
+          </button>
+
+          <button id="theme-toggle" type="button" aria-label="Toggle light or dark theme" class="btn-secondary flex h-9 w-9 items-center justify-center rounded-full transition" title="Switch theme">
+            <svg class="icon-sun hidden h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386-1.591 1.591M21 12h-2.25m-.386 6.364-1.591-1.591M12 18.75V21m-4.773-4.227-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0Z" />
+            </svg>
+            <svg class="icon-moon h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.72 9.72 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998Z" />
+            </svg>
+          </button>
+
+          <a href="#contact" class="btn-primary rounded-full px-4 py-1.5 text-xs font-semibold transition hover:opacity-90">Contact</a>
+        </div>
+      </nav>
+
+      <!-- Mobile Controls -->
+      <div class="flex items-center gap-2 md:hidden">
+        <button type="button" onclick="openCmdPalette()" aria-label="Open quick commands" class="btn-secondary flex h-9 w-9 items-center justify-center rounded-full">
+          <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" />
+          </svg>
+        </button>
+        <button id="theme-toggle-mobile" type="button" aria-label="Toggle theme" class="btn-secondary flex h-9 w-9 items-center justify-center rounded-full">
+          <svg class="icon-sun hidden h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386-1.591 1.591M21 12h-2.25m-.386 6.364-1.591-1.591M12 18.75V21m-4.773-4.227-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0Z" />
+          </svg>
+          <svg class="icon-moon h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.72 9.72 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998Z" />
+          </svg>
+        </button>
+        <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="btn-secondary flex h-9 w-9 items-center justify-center rounded-full">
+          <svg id="menu-icon-open" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+          </svg>
+          <svg id="menu-icon-close" class="hidden h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Slide-down Mobile Drawer -->
+    <div id="mobile-drawer" class="grid grid-rows-[0fr] border-t transition-all duration-300 ease-out md:hidden" style="background-color: var(--bg); border-color: var(--border);">
+      <div class="overflow-hidden">
+        <nav class="flex flex-col gap-1 px-6 py-4 text-sm text-sub">
+          <a href="#projects" class="mobile-link rounded-xl px-3 py-2.5 transition hover:text-main">Projects</a>
+          <a href="#experience" class="mobile-link rounded-xl px-3 py-2.5 transition hover:text-main">Experience</a>
+          <a href="#credentials" class="mobile-link rounded-xl px-3 py-2.5 transition hover:text-main">Credentials</a>
+          <a href="#skills" class="mobile-link rounded-xl px-3 py-2.5 transition hover:text-main">Skills</a>
+          <a href="resume.pdf" target="_blank" rel="noopener" class="mobile-link rounded-xl px-3 py-2.5 transition hover:text-main">ATS Resume (PDF)</a>
+          <button type="button" onclick="setDrawer(false); openCmdPalette();" class="rounded-xl px-3 py-2.5 text-left transition hover:text-main">Quick Search (Command Palette)</button>
+          <a href="#contact" class="mobile-link btn-primary mt-2 rounded-full px-4 py-2.5 text-center font-semibold">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="relative z-10 mx-auto max-w-5xl px-6">
+    <!-- Hero -->
+    <section id="hero" class="py-20 md:py-28">
+      <div class="hero-in pill inline-flex items-center gap-2.5 rounded-full px-3.5 py-1.5 text-xs font-medium" style="animation-delay: 0.05s">
+        <span class="status-dot"><span></span><span></span></span>
+        Open to 2027 SWE &amp; AI Internships
+      </div>
+
+      <h1 class="hero-in mt-6 block font-display text-5xl font-extrabold tracking-tight sm:text-6xl md:text-7xl name-gradient" style="animation-delay: 0.12s">
+        Neelendra Neelam
+      </h1>
+      <p class="hero-in mt-4 text-lg font-medium text-main md:text-xl" style="animation-delay: 0.2s">
+        B.Tech CSE (IoT) at SVIT '28 &middot; Full-Stack &amp; AI Developer &middot; Google Student Ambassador '26
+      </p>
+      <p class="hero-in mt-4 max-w-2xl text-base leading-relaxed text-sub" style="animation-delay: 0.28s">
+        Building installable PWAs, interactive web experiences, and generative AI workflows. Top 500 nationally (#498, Sapphire Tier) in the Google Student Ambassador Program. Based in Hyderabad, India.
+      </p>
+
+      <div class="hero-in mt-8 flex flex-wrap items-center gap-3" style="animation-delay: 0.36s">
+        <a href="#projects" class="btn-primary group inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition hover:opacity-90">
+          View Projects
+          <svg class="h-4 w-4 transition-transform group-hover:translate-x-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+          </svg>
+        </a>
+        <a href="resume.pdf" download="Neelendra_Neelam_SWE_AI_Resume.pdf" class="btn-secondary inline-flex items-center gap-2 rounded-full px-5 py-3 text-sm font-medium transition">
+          <svg class="h-4 w-4 text-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5M16.5 12 12 16.5m0 0L7.5 12m4.5 4.5V3" />
+          </svg>
+          ATS Resume
+        </a>
+        <button type="button" onclick="copyEmail()" class="btn-secondary inline-flex items-center gap-2 rounded-full px-5 py-3 text-sm font-medium transition">
+          <svg class="h-4 w-4 text-[#7C3AED]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 17.25v3.375c0 .621-.504 1.125-1.125 1.125h-9.75a1.125 1.125 0 0 1-1.125-1.125V7.875c0-.621.504-1.125 1.125-1.125H6.75a9.06 9.06 0 0 1 1.5.124m7.5 10.376h3.375c.621 0 1.125-.504 1.125-1.125V11.25c0-4.46-3.243-8.161-7.5-8.876a9.06 9.06 0 0 0-1.5-.124H9.375c-.621 0-1.125.504-1.125 1.125v3.5m7.5 10.375H9.375a1.125 1.125 0 0 1-1.125-1.125v-9.25m12 6.625v-1.875a3.375 3.375 0 0 0-3.375-3.375h-1.5a1.125 1.125 0 0 1-1.125-1.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H9.75" />
+          </svg>
+          Copy Email
+        </button>
+      </div>
+
+      <!-- Minimal Social Row -->
+      <div class="hero-in mt-10 flex flex-wrap items-center gap-2.5 text-sm" style="animation-delay: 0.44s">
+        <a href="https://www.linkedin.com/in/neelendra-neelam" target="_blank" rel="noopener" class="btn-secondary flex items-center gap-2 rounded-full px-4 py-2 text-xs font-medium transition">
+          <svg class="h-3.5 w-3.5 text-[#0A66C2]" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+          </svg>
+          <span>LinkedIn</span>
+        </a>
+        <a href="https://github.com/Neelendra07" target="_blank" rel="noopener" class="btn-secondary flex items-center gap-2 rounded-full px-4 py-2 text-xs font-medium transition">
+          <svg class="h-3.5 w-3.5 text-main" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/>
+          </svg>
+          <span>GitHub</span>
+        </a>
+        <a href="https://leetcode.com/u/Neelendra07/" target="_blank" rel="noopener" class="btn-secondary flex items-center gap-2 rounded-full px-4 py-2 text-xs font-medium transition">
+          <svg class="h-3.5 w-3.5 text-[#FFA116]" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.003-1.955a1.378 1.378 0 0 0-1.951-.003l-2.396 2.392a3.021 3.021 0 0 1-4.205.038l-.02-.019-4.276-4.193c-.652-.64-.972-1.469-.948-2.263a2.68 2.68 0 0 1 .066-.523 2.545 2.545 0 0 1 .619-1.164L9.13 8.114c1.058-1.134 3.204-1.27 4.43-.278l3.501 2.831c.593.48 1.461.387 1.94-.207a1.384 1.384 0 0 0-.207-1.943l-3.5-2.831c-.8-.647-1.766-1.045-2.774-1.202l2.015-2.158A1.384 1.384 0 0 0 13.483 0zm-2.866 12.815a1.38 1.38 0 0 0-1.38 1.382 1.38 1.38 0 0 0 1.38 1.382H20.79a1.38 1.38 0 0 0 1.38-1.382 1.38 1.38 0 0 0-1.38-1.382z"/>
+          </svg>
+          <span>LeetCode</span>
+        </a>
+        <a href="mailto:neelamneelendra@gmail.com" class="btn-secondary flex items-center gap-2 rounded-full px-4 py-2 text-xs font-medium transition">
+          <svg class="h-3.5 w-3.5 text-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75" />
+          </svg>
+          <span>Email</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="py-14">
+      <div class="merge-beam mb-10"></div>
+      <div class="section-header-morph reveal mb-8 flex flex-wrap items-end justify-between gap-4">
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-widest text-accent">Selected Work</p>
+          <h2 class="mt-1.5 font-display text-3xl font-bold text-main">Projects</h2>
+          <p class="mt-1 text-xs text-muted">Click any card (or press Enter) to open its case study.</p>
+        </div>
+        <div class="flex flex-wrap gap-2 text-xs">
+          <button type="button" data-filter="all" class="filter-btn btn-primary rounded-full px-3.5 py-1.5 font-medium transition">All</button>
+          <button type="button" data-filter="web" class="filter-btn btn-secondary rounded-full px-3.5 py-1.5 font-medium transition">Web / PWA</button>
+          <button type="button" data-filter="game" class="filter-btn btn-secondary rounded-full px-3.5 py-1.5 font-medium transition">Games</button>
+          <button type="button" data-filter="ui" class="filter-btn btn-secondary rounded-full px-3.5 py-1.5 font-medium transition">UI / Systems</button>
+        </div>
+      </div>
+
+      <div class="grid gap-5 md:grid-cols-2">
+        <!-- AttendX -->
+        <article
+          tabindex="0"
+          role="button"
+          aria-label="Open AttendX case study"
+          data-category="web"
+          data-project="attendx"
+          onclick="openProjectModal('attendx')"
+          onkeydown="handleCardKey(event, 'attendx')"
+          class="project-card reveal surface-card spotlight flex cursor-pointer flex-col justify-between rounded-3xl p-6"
+          style="transition-delay: 0.04s"
+        >
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <h3 class="font-display text-xl font-semibold text-main">AttendX</h3>
+              <span class="pill rounded-full px-2.5 py-0.5 text-[11px] font-medium">Featured PWA</span>
+            </div>
+            <p class="mt-3 text-sm leading-relaxed text-sub">
+              Installable, offline-first academic attendance PWA with contextual progress rings, floating navigation pill, horizontal swipe gestures, and haptic feedback.
+            </p>
+            <div class="mt-4 flex items-center justify-between rounded-2xl border px-3.5 py-2.5" style="background-color: var(--surface-subtle); border-color: var(--border);" onclick="event.stopPropagation()">
+              <div class="flex items-center gap-3">
+                <svg class="h-9 w-9 -rotate-90" viewBox="0 0 36 36">
+                  <circle cx="18" cy="18" r="14" fill="none" stroke="currentColor" stroke-opacity="0.14" stroke-width="3" />
+                  <circle id="attendx-ring" cx="18" cy="18" r="14" fill="none" stroke="#2563EB" stroke-width="3" stroke-dasharray="88" stroke-dashoffset="13" stroke-linecap="round" class="transition-all duration-500" />
+                </svg>
+                <div>
+                  <p id="attendx-label" class="text-xs font-semibold text-main">85% Attendance</p>
+                  <p class="text-[11px] text-muted">Offline-first PWA ring</p>
+                </div>
+              </div>
+              <button type="button" onclick="cycleAttendX()" class="pill rounded-full px-3 py-1 text-[11px] font-medium transition hover:opacity-80">
+                Simulate
+              </button>
+            </div>
+          </div>
+          <div class="mt-5 flex flex-wrap items-center justify-between gap-2 text-xs">
+            <div class="flex flex-wrap gap-2">
+              <span class="pill rounded-full px-2.5 py-1">React</span>
+              <span class="pill rounded-full px-2.5 py-1">Google AI Studio</span>
+              <span class="pill rounded-full px-2.5 py-1">PWA</span>
+            </div>
+            <span class="text-[11px] font-medium text-accent">Case study &rarr;</span>
+          </div>
+        </article>
+
+        <!-- Astro-Drift -->
+        <article
+          tabindex="0"
+          role="button"
+          aria-label="Open Astro-Drift case study"
+          data-category="game"
+          data-project="astro-drift"
+          onclick="openProjectModal('astro-drift')"
+          onkeydown="handleCardKey(event, 'astro-drift')"
+          class="project-card reveal surface-card spotlight flex cursor-pointer flex-col justify-between rounded-3xl p-6"
+          style="transition-delay: 0.1s"
+        >
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <h3 class="font-display text-xl font-semibold text-main">Astro-Drift</h3>
+              <a href="https://astro-drift.netlify.app" target="_blank" rel="noopener" onclick="event.stopPropagation()" class="pill rounded-full px-3 py-1 text-xs font-medium transition hover:opacity-80">
+                Play Live &nearr;
+              </a>
+            </div>
+            <p class="mt-3 text-sm leading-relaxed text-sub">
+              Zero-dependency single-file HTML5 arcade survival game running at 60 FPS with procedural Web Audio API 8-bit synthesis and haptic vibration feedback.
+            </p>
+          </div>
+          <div class="mt-5 flex flex-wrap items-center justify-between gap-2 text-xs">
+            <div class="flex flex-wrap gap-2">
+              <span class="pill rounded-full px-2.5 py-1">HTML5 Canvas</span>
+              <span class="pill rounded-full px-2.5 py-1">JavaScript</span>
+              <span class="pill rounded-full px-2.5 py-1">Web Audio API</span>
+            </div>
+            <span class="text-[11px] font-medium text-accent">Case study &rarr;</span>
+          </div>
+        </article>
+
+        <!-- VEX Studio -->
+        <article
+          tabindex="0"
+          role="button"
+          aria-label="Open VEX Studio case study"
+          data-category="web"
+          data-project="vex-studio"
+          onclick="openProjectModal('vex-studio')"
+          onkeydown="handleCardKey(event, 'vex-studio')"
+          class="project-card reveal surface-card spotlight flex cursor-pointer flex-col justify-between rounded-3xl p-6"
+          style="transition-delay: 0.16s"
+        >
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <h3 class="font-display text-xl font-semibold text-main">VEX Studio</h3>
+              <a href="https://neelendra-dynamicweb-ver2.netlify.app" target="_blank" rel="noopener" onclick="event.stopPropagation()" class="pill rounded-full px-3 py-1 text-xs font-medium transition hover:opacity-80">
+                Live Demo &nearr;
+              </a>
+            </div>
+            <p class="mt-3 text-sm leading-relaxed text-sub">
+              Modern multi-section digital studio landing page deployed on Netlify with responsive layouts and clean visual hierarchy.
+            </p>
+          </div>
+          <div class="mt-5 flex flex-wrap items-center justify-between gap-2 text-xs">
+            <div class="flex flex-wrap gap-2">
+              <span class="pill rounded-full px-2.5 py-1">HTML</span>
+              <span class="pill rounded-full px-2.5 py-1">CSS</span>
+              <span class="pill rounded-full px-2.5 py-1">JavaScript</span>
+              <span class="pill rounded-full px-2.5 py-1">Netlify</span>
+            </div>
+            <span class="text-[11px] font-medium text-accent">Case study &rarr;</span>
+          </div>
+        </article>
+
+        <!-- Neo-Pulse -->
+        <article
+          tabindex="0"
+          role="button"
+          aria-label="Open Neo-Pulse case study"
+          data-category="ui"
+          data-project="neo-pulse"
+          onclick="openProjectModal('neo-pulse')"
+          onkeydown="handleCardKey(event, 'neo-pulse')"
+          class="project-card reveal surface-card spotlight flex cursor-pointer flex-col justify-between rounded-3xl p-6"
+          style="transition-delay: 0.22s"
+        >
+          <div>
+            <h3 class="font-display text-xl font-semibold text-main">Neo-Pulse</h3>
+            <p class="mt-3 text-sm leading-relaxed text-sub">
+              Scroll-animated React web experience exploring RISC Architecture with hardware-accelerated Framer Motion transitions and responsive layouts.
+            </p>
+          </div>
+          <div class="mt-5 flex flex-wrap items-center justify-between gap-2 text-xs">
+            <div class="flex flex-wrap gap-2">
+              <span class="pill rounded-full px-2.5 py-1">React</span>
+              <span class="pill rounded-full px-2.5 py-1">Tailwind CSS</span>
+              <span class="pill rounded-full px-2.5 py-1">Framer Motion</span>
+            </div>
+            <span class="text-[11px] font-medium text-accent">Case study &rarr;</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Experience & Education -->
+    <section id="experience" class="py-14">
+      <div class="merge-beam mb-10"></div>
+      <div class="section-header-morph reveal mb-8">
+        <p class="text-xs font-semibold uppercase tracking-widest text-[#7C3AED]">Background</p>
+        <h2 class="mt-1.5 font-display text-3xl font-bold text-main">Experience &amp; Education</h2>
+      </div>
+
+      <div class="grid items-start gap-5 md:grid-cols-3">
+        <!-- GSA -->
+        <div class="reveal surface-card spotlight rounded-3xl p-6" style="transition-delay: 0.04s">
+          <div class="flex items-center justify-between">
+            <p class="text-xs font-medium text-accent">Nov 2026 &ndash; Present</p>
+            <svg class="h-5 w-5" viewBox="0 0 24 24">
+              <path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/>
+              <path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/>
+              <path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/>
+              <path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/>
+            </svg>
+          </div>
+          <h3 class="mt-3 font-display text-lg font-semibold text-main">Google Student Ambassador '26</h3>
+          <p class="text-xs text-muted">SVIT &middot; GID: 16430 &middot; #498 National Rank (Sapphire)</p>
+          <p class="mt-3 text-sm leading-relaxed text-sub">
+            Top 500 nationally with 3,563 points. Hosted "Game On Night" &amp; "2027: Make It Happen Night", 1-on-1 Gemini and NotebookLM walkthroughs, and reels reaching 10K+ organic views.
+          </p>
+          <button
+            type="button"
+            onclick="openModal('gsa-rank.jpg', 'GSA #498 National Rank · Sapphire · 3,563 pts')"
+            class="mt-4 flex w-full items-center gap-3 rounded-2xl border p-2 text-left transition hover:opacity-90"
+            style="background-color: var(--surface-subtle); border-color: var(--border);"
+          >
+            <img src="gsa-rank.jpg" alt="GSA Rank Proof" onerror="this.style.display='none'" class="h-11 w-11 shrink-0 rounded-xl bg-white object-cover object-top" />
+            <div class="min-w-0 flex-1">
+              <p class="truncate text-xs font-medium text-main">Rank Card Screenshot</p>
+              <p class="text-[11px] text-accent">Click to view full card &nearr;</p>
+            </div>
+          </button>
+        </div>
+
+        <!-- Hackathon -->
+        <div class="reveal surface-card spotlight rounded-3xl p-6" style="transition-delay: 0.1s">
+          <div class="flex items-center justify-between">
+            <p class="text-xs font-medium text-[#7C3AED]">Aug 2026</p>
+            <svg class="h-5 w-5 text-[#7C3AED]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+              <path stroke-linecap="round" stroke-linejoin="round" d="m3.75 13.5 10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75Z" />
+            </svg>
+          </div>
+          <h3 class="mt-3 font-display text-lg font-semibold text-main">Team Zenith &mdash; 24h Hackathon</h3>
+          <p class="text-xs text-muted">4-Member Engineering Team</p>
+          <p class="mt-3 text-sm leading-relaxed text-sub">
+            Collaborated in a 24-hour college hackathon to build a multi-platform AI content-repurposing prototype using structured prompt pipelines.
+          </p>
+        </div>
+
+        <!-- Education -->
+        <div class="reveal surface-card spotlight rounded-3xl p-6" style="transition-delay: 0.16s">
+          <div class="flex items-center justify-between">
+            <p class="text-xs font-medium text-accent">2024 &ndash; 2028 (Expected)</p>
+            <svg class="h-5 w-5 text-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4.26 10.147a60.438 60.438 0 0 0-.491 6.347A48.62 48.62 0 0 1 12 20.904a48.62 48.62 0 0 1 8.232-4.41 60.46 60.46 0 0 0-.491-6.347m-15.482 0a50.636 50.636 0 0 0-2.658-.813A59.906 59.906 0 0 1 12 3.493a59.903 59.903 0 0 1 10.399 5.84c-.896.248-1.783.52-2.658.814m-15.482 0A50.717 50.717 0 0 1 12 13.489a50.702 50.702 0 0 1 7.74-3.342" />
+            </svg>
+          </div>
+          <h3 class="mt-3 font-display text-lg font-semibold text-main">B.Tech CSE (IoT)</h3>
+          <p class="text-xs text-muted">Swami Vivekananda Institute of Technology (SVIT)</p>
+          <p class="mt-3 text-sm leading-relaxed text-sub">
+            Secunderabad, India. Core focus on Data Structures &amp; Algorithms, OOP (Java), DBMS, Computer Networks, and Software Engineering.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Credentials -->
+    <section id="credentials" class="py-14">
+      <div class="merge-beam mb-10"></div>
+      <div class="section-header-morph reveal mb-8">
+        <p class="text-xs font-semibold uppercase tracking-widest text-accent">Verified</p>
+        <h2 class="mt-1.5 font-display text-3xl font-bold text-main">Credentials &amp; Certifications</h2>
+      </div>
+
+      <div class="grid items-start gap-5 md:grid-cols-3">
+        <!-- Vertex AI -->
+        <div class="reveal surface-card spotlight flex flex-col justify-between rounded-3xl p-6" style="transition-delay: 0.04s">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <p class="text-xs text-muted">Google Cloud / Credly</p>
+              <span class="pill rounded-full px-2.5 py-0.5 text-[10px] font-medium">Aug 2026</span>
+            </div>
+            <div class="mt-3 flex items-center gap-3">
+              <button type="button" onclick="openModal('vertex-badge.png', 'Prompt Design in Vertex AI Skill Badge')" class="group shrink-0 overflow-hidden rounded-2xl border border-black/10 bg-white p-1.5 transition hover:scale-105" title="Click to inspect badge">
+                <img src="vertex-badge.png" alt="Prompt Design in Vertex AI Skill Badge" onerror="this.parentElement.style.display='none'" class="h-14 w-14 object-contain" />
+              </button>
+              <h3 class="font-display text-base font-semibold leading-snug text-main">Prompt Design in Vertex AI Skill Badge</h3>
+            </div>
+          </div>
+          <a href="https://www.credly.com/badges/c5465efc-cc68-4aa8-af7c-ee0696831c9d/public_url" target="_blank" rel="noopener" class="pill mt-5 inline-flex w-fit items-center gap-1.5 rounded-full px-4 py-2 text-xs font-semibold transition hover:opacity-80">
+            View Credential &nearr;
+          </a>
+        </div>
+
+        <!-- SmartBridge -->
+        <div class="reveal surface-card spotlight rounded-3xl p-6" style="transition-delay: 0.1s">
+          <div class="flex items-center justify-between gap-2">
+            <p class="text-xs text-muted">SmartBridge / SkillWallet</p>
+            <span class="pill rounded-full px-2.5 py-0.5 text-[10px] font-medium">Oct 2026</span>
+          </div>
+          <h3 class="mt-3 font-display text-base font-semibold text-main">Generative AI &amp; Antigravity Workshop</h3>
+          <p class="mt-2 text-xs leading-relaxed text-sub">
+            Completed hands-on generative AI workflows and certification via SkillWallet.
+          </p>
+        </div>
+
+        <!-- Google Skills -->
+        <div class="reveal surface-card spotlight flex flex-col justify-between rounded-3xl p-6" style="transition-delay: 0.16s">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <p class="text-xs text-muted">Google Skills</p>
+              <span class="pill rounded-full px-2.5 py-0.5 text-[10px] font-medium">ID: aa91a0c7</span>
+            </div>
+            <h3 class="mt-3 font-display text-base font-semibold text-main">Google Skills Profile</h3>
+            <p class="mt-2 text-xs leading-relaxed text-sub">
+              Public profile showcasing verified skill badges and GenAI/LLM labs.
+            </p>
+          </div>
+          <a href="https://www.skills.google/public_profiles/aa91a0c7-afb6-4ae5-8833-231cf503085b" target="_blank" rel="noopener" class="pill mt-5 inline-flex w-fit items-center gap-1.5 rounded-full px-4 py-2 text-xs font-semibold transition hover:opacity-80">
+            View Profile &nearr;
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="py-14">
+      <div class="merge-beam mb-10"></div>
+      <div class="section-header-morph reveal mb-8">
+        <p class="text-xs font-semibold uppercase tracking-widest text-[#7C3AED]">Toolkit</p>
+        <h2 class="mt-1.5 font-display text-3xl font-bold text-main">Skills</h2>
+      </div>
+
+      <div class="grid items-start gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <div class="reveal surface-card spotlight rounded-3xl p-5" style="transition-delay: 0.04s">
+          <h3 class="text-xs font-semibold uppercase tracking-wider text-accent">Languages</h3>
+          <div class="mt-3.5 flex flex-wrap gap-2 text-xs">
+            <span class="pill rounded-full px-2.5 py-1">Python</span>
+            <span class="pill rounded-full px-2.5 py-1">Java</span>
+            <span class="pill rounded-full px-2.5 py-1">C</span>
+            <span class="pill rounded-full px-2.5 py-1">JavaScript</span>
+          </div>
+        </div>
+
+        <div class="reveal surface-card spotlight rounded-3xl p-5" style="transition-delay: 0.08s">
+          <h3 class="text-xs font-semibold uppercase tracking-wider text-[#7C3AED]">Web &amp; Mobile</h3>
+          <div class="mt-3.5 flex flex-wrap gap-2 text-xs">
+            <span class="pill rounded-full px-2.5 py-1">HTML</span>
+            <span class="pill rounded-full px-2.5 py-1">CSS</span>
+            <span class="pill rounded-full px-2.5 py-1">React</span>
+            <span class="pill rounded-full px-2.5 py-1">Tailwind CSS</span>
+            <span class="pill rounded-full px-2.5 py-1">Flutter / Dart</span>
+          </div>
+        </div>
+
+        <div class="reveal surface-card spotlight rounded-3xl p-5" style="transition-delay: 0.12s">
+          <h3 class="text-xs font-semibold uppercase tracking-wider text-accent">Databases &amp; Tools</h3>
+          <div class="mt-3.5 flex flex-wrap gap-2 text-xs">
+            <span class="pill rounded-full px-2.5 py-1">MySQL</span>
+            <span class="pill rounded-full px-2.5 py-1">Google AI Studio</span>
+            <span class="pill rounded-full px-2.5 py-1">Netlify</span>
+            <span class="pill rounded-full px-2.5 py-1">VS Code</span>
+          </div>
+        </div>
+
+        <div class="reveal surface-card spotlight rounded-3xl p-5" style="transition-delay: 0.16s">
+          <h3 class="text-xs font-semibold uppercase tracking-wider text-[#7C3AED]">Hardware &amp; IoT</h3>
+          <div class="mt-3.5 flex flex-wrap gap-2 text-xs">
+            <span class="pill rounded-full px-2.5 py-1">Arduino UNO</span>
+            <span class="pill rounded-full px-2.5 py-1">Raspberry Pi</span>
+            <span class="pill rounded-full px-2.5 py-1">8051</span>
+            <span class="pill rounded-full px-2.5 py-1">8086 Assembly</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-16 text-center">
+      <div class="merge-beam mb-12"></div>
+      <div class="reveal surface-card spotlight mx-auto max-w-2xl rounded-3xl p-10">
+        <h2 class="font-display text-3xl font-bold text-main">Let's Connect</h2>
+        <p class="mt-3 text-sm text-sub">
+          Open to 2027 SWE &amp; AI internships, hackathon teams, and full-stack builds.
+        </p>
+        <div class="mt-6 flex flex-wrap justify-center gap-3">
+          <a href="mailto:neelamneelendra@gmail.com" class="btn-primary inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition hover:opacity-90">
+            neelamneelendra@gmail.com
+          </a>
+          <button type="button" onclick="copyEmail()" class="btn-secondary rounded-full px-5 py-3 text-sm font-medium transition">
+            Copy
+          </button>
+          <a href="resume.pdf" download="Neelendra_Neelam_SWE_AI_Resume.pdf" class="btn-secondary rounded-full px-5 py-3 text-sm font-medium transition">
+            Resume PDF
+          </a>
+        </div>
+        <div class="mt-6 flex justify-center gap-6 text-xs font-medium text-muted">
+          <a href="https://www.linkedin.com/in/neelendra-neelam" target="_blank" rel="noopener" class="rounded-md transition hover:text-main">LinkedIn</a>
+          <a href="https://github.com/Neelendra07" target="_blank" rel="noopener" class="rounded-md transition hover:text-main">GitHub</a>
+          <a href="https://leetcode.com/u/Neelendra07/" target="_blank" rel="noopener" class="rounded-md transition hover:text-main">LeetCode</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Subtle "Currently" Strip -->
+    <div class="reveal pb-10 text-center">
+      <div class="pill inline-flex flex-wrap items-center justify-center gap-2 rounded-full px-4 py-2 text-xs">
+        <span class="status-dot"><span></span><span></span></span>
+        <span class="font-medium text-main">Currently:</span>
+        <span class="text-sub">Building 3-2 flagship project &middot; Prepping for GATE CS &amp; 2027 SWE internships</span>
+      </div>
+    </div>
+  </main>
+
+  <footer class="relative z-10 border-t py-8 text-center text-xs text-muted" style="border-color: var(--border);">
+    &copy; 2026 Neelendra Neelam &middot; Hyderabad, India
+  </footer>
+
+  <script>
+    // =========================================================
+    // 1. THEME TOGGLE (Light default -> Dark toggleable)
+    // =========================================================
+    const root = document.documentElement;
+    const sunIcons = document.querySelectorAll('.icon-sun');
+    const moonIcons = document.querySelectorAll('.icon-moon');
+    function applyTheme(theme) {
+      root.setAttribute('data-theme', theme);
+      localStorage.setItem('portfolio-theme-v2', theme);
+      sunIcons.forEach((el) => el.classList.toggle('hidden', theme === 'light'));
+      moonIcons.forEach((el) => el.classList.toggle('hidden', theme === 'dark'));
+    }
+    applyTheme(localStorage.getItem('portfolio-theme-v2') || 'light');
+    function toggleTheme() {
+      applyTheme(root.getAttribute('data-theme') === 'light' ? 'dark' : 'light');
+    }
+    document.getElementById('theme-toggle')?.addEventListener('click', toggleTheme);
+    document.getElementById('theme-toggle-mobile')?.addEventListener('click', toggleTheme);
+
+    const isMac = /Mac|iPhone|iPad|iPod/i.test(navigator.platform || navigator.userAgent);
+    const shortcutLabel = document.getElementById('cmd-shortcut-label');
+    if (shortcutLabel) shortcutLabel.textContent = isMac ? '⌘K' : 'Ctrl K';
+
+    // =========================================================
+    // 2. 1:1 SYNCED NAVBAR + PAGE LIVING GEMINI SPARKLE ENGINE
+    // =========================================================
+    const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const stageEl = document.getElementById('living-sparkle-stage');
+    const haloEl = document.getElementById('sparkle-halo');
+    const rippleEl = document.getElementById('sparkle-ripple');
+    const navRippleEl = document.getElementById('nav-spark-ripple');
+    const corePath = document.getElementById('living-core');
+    const innerPath = document.getElementById('living-inner');
+    const navSparkPath = document.getElementById('nav-spark-path');
+    const navSparkInner = document.getElementById('nav-spark-inner');
+    const navSparkSvg = document.getElementById('nav-spark-svg');
+    const satEls = [
+      document.getElementById('sat-0'),
+      document.getElementById('sat-1'),
+      document.getElementById('sat-2')
+    ];
+    const navSatEls = [
+      document.getElementById('nav-sat-0'),
+      document.getElementById('nav-sat-1'),
+      document.getElementById('nav-sat-2')
+    ];
+    const lgStops = [
+      document.getElementById('lg-stop-1'),
+      document.getElementById('lg-stop-2'),
+      document.getElementById('lg-stop-3')
+    ];
+    const ngStops = [
+      document.getElementById('ng-stop-1'),
+      document.getElementById('ng-stop-2'),
+      document.getElementById('ng-stop-3')
+    ];
+    const progressBar = document.getElementById('scroll-progress');
+    const pxAurora = document.getElementById('px-aurora');
+    const pxWave1 = document.getElementById('px-wave1');
+    const pxWave2 = document.getElementById('px-wave2');
+    const pxOrb1 = document.getElementById('px-orb1');
+    const pxOrb2 = document.getElementById('px-orb2');
+
+    // Parametric 4-point crystalline Bezier star
+    function buildMorphPath(R, u, v) {
+      const cx = 50, cy = 50;
+      const uR = u * R;
+      const vR = v * R;
+      return `M ${cx} ${(cy - R).toFixed(2)} ` +
+        `C ${(cx + uR).toFixed(2)} ${(cy - vR).toFixed(2)} ${(cx + vR).toFixed(2)} ${(cy - uR).toFixed(2)} ${(cx + R).toFixed(2)} ${cy} ` +
+        `C ${(cx + vR).toFixed(2)} ${(cy + uR).toFixed(2)} ${(cx + uR).toFixed(2)} ${(cy + vR).toFixed(2)} ${cx} ${(cy + R).toFixed(2)} ` +
+        `C ${(cx - uR).toFixed(2)} ${(cy + vR).toFixed(2)} ${(cx - vR).toFixed(2)} ${(cy + uR).toFixed(2)} ${(cx - R).toFixed(2)} ${cy} ` +
+        `C ${(cx - vR).toFixed(2)} ${(cy - uR).toFixed(2)} ${(cx - uR).toFixed(2)} ${(cy - vR).toFixed(2)} ${cx} ${(cy - R).toFixed(2)} Z`;
+    }
+
+    // Sleek star-derived keyframes across scroll [0 -> 1]
+    const KEYFRAMES = [
+      // 0.00: Hero — Crisp upright Gemini 4-point Sparkle
+      { t: 0.00, x: 0.87, y: 0.24, u: 0.05, v: 0.22, r: 40, rot: 0,   split: 0.0, c1: [29, 78, 216],  c2: [147, 51, 234], c3: [219, 39, 119] },
+      // 0.24: Projects — Slender Razor Starburst
+      { t: 0.24, x: 0.08, y: 0.36, u: 0.03, v: 0.13, r: 37, rot: 45,  split: 0.0, c1: [2, 132, 199],  c2: [37, 99, 235],  c3: [124, 58, 237] },
+      // 0.48: Experience — Faceted Diamond Spark
+      { t: 0.48, x: 0.91, y: 0.46, u: 0.15, v: 0.36, r: 34, rot: 135, split: 0.0, c1: [99, 102, 241], c2: [147, 51, 234], c3: [236, 72, 153] },
+      // 0.68: Credentials — Crisp 4-Point Crystal
+      { t: 0.68, x: 0.08, y: 0.56, u: 0.10, v: 0.28, r: 33, rot: 225, split: 0.0, c1: [13, 148, 136], c2: [2, 132, 199],  c3: [79, 70, 229] },
+      // 0.84: Skills — Compact Star Core + 3 Synced Orbiting Satellites
+      { t: 0.84, x: 0.86, y: 0.56, u: 0.08, v: 0.26, r: 24, rot: 300, split: 1.0, c1: [124, 58, 237], c2: [168, 85, 247], c3: [56, 189, 248] },
+      // 1.00: Contact — Re-merged Luminous Gemini Sparkle
+      { t: 1.00, x: 0.09, y: 0.72, u: 0.05, v: 0.22, r: 38, rot: 360, split: 0.0, c1: [29, 78, 216],  c2: [147, 51, 234], c3: [219, 39, 119] }
+    ];
+
+    function lerp(a, b, t) { return a + (b - a) * t; }
+    function smoothstep(t) { return t * t * (3 - 2 * t); }
+    function rgbStr(c) { return `rgb(${Math.round(c[0])}, ${Math.round(c[1])}, ${Math.round(c[2])})`; }
+    function lerpRgb(a, b, t) { return [lerp(a[0], b[0], t), lerp(a[1], b[1], t), lerp(a[2], b[2], t)]; }
+
+    function sampleKeyframes(t) {
+      const clamped = Math.max(0, Math.min(1, t));
+      let k0 = KEYFRAMES[0], k1 = KEYFRAMES[KEYFRAMES.length - 1];
+      for (let i = 0; i < KEYFRAMES.length - 1; i++) {
+        if (clamped >= KEYFRAMES[i].t && clamped <= KEYFRAMES[i + 1].t) {
+          k0 = KEYFRAMES[i];
+          k1 = KEYFRAMES[i + 1];
+          break;
+        }
+      }
+      const span = Math.max(0.0001, k1.t - k0.t);
+      const local = smoothstep((clamped - k0.t) / span);
+      return {
+        x: lerp(k0.x, k1.x, local),
+        y: lerp(k0.y, k1.y, local),
+        u: lerp(k0.u, k1.u, local),
+        v: lerp(k0.v, k1.v, local),
+        r: lerp(k0.r, k1.r, local),
+        rot: lerp(k0.rot, k1.rot, local),
+        split: lerp(k0.split, k1.split, local),
+        c1: lerpRgb(k0.c1, k1.c1, local),
+        c2: lerpRgb(k0.c2, k1.c2, local),
+        c3: lerpRgb(k0.c3, k1.c3, local)
+      };
+    }
+
+    const spring = {
+      scrollT: 0,
+      launch: 0,
+      lastScrollY: window.scrollY,
+      scrollVel: 0,
+      px: window.innerWidth * 0.87,
+      py: window.innerHeight * 0.24,
+      u: 0.05,
+      v: 0.22,
+      r: 40,
+      rot: 0,
+      split: 0,
+      c1: [29, 78, 216],
+      c2: [147, 51, 234],
+      c3: [219, 39, 119],
+      burst: 0,
+      burstVel: 0,
+      spinBonus: 0,
+      mouseX: -9999,
+      mouseY: -9999
+    };
+
+    window.addEventListener('mousemove', (e) => {
+      spring.mouseX = e.clientX;
+      spring.mouseY = e.clientY;
+    }, { passive: true });
+    window.addEventListener('mouseleave', () => {
+      spring.mouseX = -9999;
+      spring.mouseY = -9999;
+    });
+
+    // Clicking either the navbar sparkle or floating sparkle fires a dual synced pulse
+    function triggerSparkleBurst() {
+      window.getSelection?.()?.removeAllRanges?.();
+      spring.burstVel = 0.44;
+      spring.spinBonus += 90;
+      [rippleEl, navRippleEl].forEach((el) => {
+        if (!el) return;
+        el.classList.remove('burst');
+        void el.offsetWidth;
+        el.classList.add('burst');
+      });
+    }
+
+    // Active Section Scroll-Spy (clears cleanly at Hero & Contact)
+    const spyLinks = document.querySelectorAll('.nav-link[data-spy]');
+    const spySectionIds = ['projects', 'experience', 'credentials', 'skills'];
+    function updateScrollSpy() {
+      const scrollY = window.scrollY;
+      const probeY = scrollY + window.innerHeight * 0.34;
+      let activeId = '';
+
+      const contactEl = document.getElementById('contact');
+      const atBottom = window.innerHeight + scrollY >= document.documentElement.scrollHeight - 40;
+      const inContact = contactEl && probeY >= contactEl.offsetTop;
+
+      if (scrollY > 140 && !atBottom && !inContact) {
+        for (const id of spySectionIds) {
+          const el = document.getElementById(id);
+          if (!el) continue;
+          const top = el.offsetTop - 60;
+          const bottom = top + el.offsetHeight;
+          if (probeY >= top && probeY < bottom) {
+            activeId = id;
+            break;
+          }
+        }
+      }
+
+      spyLinks.forEach((link) => {
+        link.classList.toggle('active', link.dataset.spy === activeId);
+      });
+    }
+    window.addEventListener('scroll', updateScrollSpy, { passive: true });
+    window.addEventListener('resize', updateScrollSpy, { passive: true });
+    updateScrollSpy();
+
+    function animateSparkle(now) {
+      const scrollY = window.scrollY;
+      const maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+      const targetT = Math.max(0, Math.min(1, scrollY / maxScroll));
+
+      progressBar.style.width = `${targetT * 100}%`;
+
+      // Smooth "launch" factor: 0 at Hero rest -> 1 as soon as user starts scrolling
+      const targetLaunch = smoothstep(Math.min(1, scrollY / 75));
+      spring.launch = lerp(spring.launch, targetLaunch, prefersReduced ? 1 : 0.1);
+
+      const rawVel = scrollY - spring.lastScrollY;
+      spring.lastScrollY = scrollY;
+      spring.scrollVel = lerp(spring.scrollVel, Math.max(-40, Math.min(40, rawVel)), 0.14);
+      spring.scrollT = lerp(spring.scrollT, targetT, prefersReduced ? 1 : 0.085);
+
+      const sample = sampleKeyframes(spring.scrollT);
+      const timeSec = now * 0.001;
+
+      // Idle float scales up smoothly once launched off scroll 0%
+      const idleX = prefersReduced ? 0 : Math.sin(timeSec * 1.1) * (1.8 + 4.5 * spring.launch);
+      const idleY = prefersReduced ? 0 : Math.cos(timeSec * 1.45) * (2.5 + 5.5 * spring.launch);
+      let targetX = sample.x * window.innerWidth + idleX;
+      let targetY = sample.y * window.innerHeight + idleY;
+
+      // Magnetic cursor attraction
+      const dx = spring.mouseX - spring.px;
+      const dy = spring.mouseY - spring.py;
+      const dist = Math.hypot(dx, dy);
+      let proximity = 0;
+      if (!prefersReduced && dist < 240) {
+        proximity = Math.pow(1 - dist / 240, 1.8);
+        targetX += dx * proximity * 0.22;
+        targetY += dy * proximity * 0.22;
+      }
+
+      // Elastic click burst spring
+      spring.burstVel += (0 - spring.burst) * 0.18;
+      spring.burstVel *= 0.78;
+      spring.burst += spring.burstVel;
+
+      const ease = prefersReduced ? 1 : 0.11;
+      spring.px = lerp(spring.px, targetX, ease);
+      spring.py = lerp(spring.py, targetY, ease);
+      spring.u = lerp(spring.u, sample.u, ease);
+      spring.v = lerp(spring.v, sample.v, ease);
+      spring.r = lerp(spring.r, sample.r, ease);
+      spring.rot = lerp(spring.rot, sample.rot + spring.spinBonus, ease * 0.9);
+      spring.split = lerp(spring.split, Math.min(1, sample.split + Math.max(0, spring.burst) * 1.3), ease);
+      spring.c1 = lerpRgb(spring.c1, sample.c1, ease);
+      spring.c2 = lerpRgb(spring.c2, sample.c2, ease);
+      spring.c3 = lerpRgb(spring.c3, sample.c3, ease);
+
+      const velStretch = prefersReduced ? 0 : Math.min(0.12, Math.abs(spring.scrollVel) * 0.004) * spring.launch;
+      const scaleX = 1 - velStretch * 0.6 + spring.burst * 0.32 + proximity * 0.12;
+      const scaleY = 1 + velStretch + spring.burst * 0.32 + proximity * 0.12;
+
+      // Calm upright at scroll 0%, lively sway once launched
+      const sway = prefersReduced ? 0 : Math.sin(timeSec * 0.85) * (5 * spring.launch) + proximity * 20;
+      const liveRot = spring.rot + sway;
+
+      stageEl.style.transform = `translate3d(${spring.px.toFixed(1)}px, ${spring.py.toFixed(1)}px, 0) scale(${scaleX.toFixed(3)}, ${scaleY.toFixed(3)})`;
+
+      // Exact 1:1 shared geometry for BOTH page sparkle and navbar sparkle
+      const breatheR = spring.r + (prefersReduced ? 0 : Math.sin(timeSec * 2.0) * (0.7 + 0.6 * spring.launch));
+      const outerPathStr = buildMorphPath(breatheR, spring.u, spring.v);
+      const innerPathStr = buildMorphPath(breatheR * 0.54, Math.max(0.03, spring.u * 0.6), Math.max(0.14, spring.v * 0.68));
+      const outerRotAttr = `rotate(${liveRot.toFixed(2)} 50 50)`;
+      const innerRotAttr = `rotate(${(-liveRot * 0.55).toFixed(2)} 50 50)`;
+
+      // Apply 1:1 to Floating Page Sparkle
+      corePath.setAttribute('d', outerPathStr);
+      corePath.setAttribute('transform', outerRotAttr);
+      innerPath.setAttribute('d', innerPathStr);
+      innerPath.setAttribute('transform', innerRotAttr);
+
+      // Apply exact 1:1 Twin to Navbar Sparkle (+ synced elastic pulse scale)
+      navSparkPath.setAttribute('d', outerPathStr);
+      navSparkPath.setAttribute('transform', outerRotAttr);
+      navSparkInner.setAttribute('d', innerPathStr);
+      navSparkInner.setAttribute('transform', innerRotAttr);
+      const navScale = 1 + spring.burst * 0.28;
+      navSparkSvg.style.transform = `scale(${navScale.toFixed(3)})`;
+
+      // Synced Orbiting Satellites: 3 micro-sparkles on page + 3 micro-dots on navbar
+      const splitVal = spring.split;
+      const orbitAngles = [timeSec * 1.45, timeSec * 1.45 + 2.094, timeSec * 1.45 + 4.188];
+      satEls.forEach((sat, idx) => {
+        const radius = splitVal * (28 + idx * 3);
+        const sx = Math.cos(orbitAngles[idx]) * radius;
+        const sy = Math.sin(orbitAngles[idx]) * radius;
+        const sScale = 0.4 + splitVal * (0.72 - idx * 0.08);
+        if (sat) {
+          sat.setAttribute('opacity', (splitVal * 0.94).toFixed(3));
+          sat.setAttribute('transform', `translate(${sx.toFixed(1)} ${sy.toFixed(1)}) rotate(${(liveRot * 1.3).toFixed(1)} 50 50) scale(${sScale.toFixed(2)})`);
+        }
+        const navSat = navSatEls[idx];
+        if (navSat) {
+          const navRadius = splitVal * (44 + idx * 4);
+          const nx = 50 + Math.cos(orbitAngles[idx]) * navRadius;
+          const ny = 50 + Math.sin(orbitAngles[idx]) * navRadius;
+          navSat.setAttribute('cx', nx.toFixed(1));
+          navSat.setAttribute('cy', ny.toFixed(1));
+          navSat.setAttribute('opacity', (splitVal * 0.9).toFixed(3));
+        }
+      });
+
+      // Exact 1:1 Gradient Color Sync
+      const str1 = rgbStr(spring.c1);
+      const str2 = rgbStr(spring.c2);
+      const str3 = rgbStr(spring.c3);
+      lgStops[0].setAttribute('stop-color', str1);
+      lgStops[1].setAttribute('stop-color', str2);
+      lgStops[2].setAttribute('stop-color', str3);
+      ngStops[0].setAttribute('stop-color', str1);
+      ngStops[1].setAttribute('stop-color', str2);
+      ngStops[2].setAttribute('stop-color', str3);
+
+      haloEl.style.background = `radial-gradient(circle, ${str2} 0%, ${str3} 55%, transparent 75%)`;
+      rippleEl.style.borderColor = str2;
+      if (navRippleEl) navRippleEl.style.borderColor = str2;
+
+      if (!prefersReduced) {
+        pxAurora.style.transform = `translate3d(0, ${(scrollY * 0.07).toFixed(1)}px, 0)`;
+        pxWave1.style.transform = `translate3d(${(scrollY * 0.025).toFixed(1)}px, ${(scrollY * 0.10).toFixed(1)}px, 0)`;
+        pxWave2.style.transform = `translate3d(${(-scrollY * 0.02).toFixed(1)}px, ${(scrollY * 0.06).toFixed(1)}px, 0)`;
+        pxOrb1.style.transform = `translate3d(0, ${(-scrollY * 0.08).toFixed(1)}px, 0)`;
+        pxOrb2.style.transform = `translate3d(0, ${(-scrollY * 0.11).toFixed(1)}px, 0)`;
+      }
+
+      requestAnimationFrame(animateSparkle);
+    }
+    requestAnimationFrame(animateSparkle);
+
+    // =========================================================
+    // 3. SCROLL REVEAL & SPOTLIGHT / BORDER SHIMMER
+    // =========================================================
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.reveal').forEach((el) => revealObserver.observe(el));
+
+    document.querySelectorAll('.spotlight').forEach((card) => {
+      card.addEventListener('mousemove', (e) => {
+        const rect = card.getBoundingClientRect();
+        card.style.setProperty('--mx', `${e.clientX - rect.left}px`);
+        card.style.setProperty('--my', `${e.clientY - rect.top}px`);
+      });
+    });
+
+    // =========================================================
+    // 4. MOBILE DRAWER & PROJECT FILTERS
+    // =========================================================
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const drawer = document.getElementById('mobile-drawer');
+    const iconOpen = document.getElementById('menu-icon-open');
+    const iconClose = document.getElementById('menu-icon-close');
+    function setDrawer(open) {
+      drawer.style.gridTemplateRows = open ? '1fr' : '0fr';
+      menuBtn.setAttribute('aria-expanded', String(open));
+      iconOpen.classList.toggle('hidden', open);
+      iconClose.classList.toggle('hidden', !open);
+    }
+    menuBtn.addEventListener('click', () => {
+      setDrawer(menuBtn.getAttribute('aria-expanded') !== 'true');
+    });
+    document.querySelectorAll('.mobile-link').forEach((link) => {
+      link.addEventListener('click', () => setDrawer(false));
+    });
+
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const projectCards = document.querySelectorAll('.project-card');
+    filterBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const filter = btn.dataset.filter;
+        filterBtns.forEach((b) => {
+          b.className = 'filter-btn btn-secondary rounded-full px-3.5 py-1.5 font-medium transition';
+        });
+        btn.className = 'filter-btn btn-primary rounded-full px-3.5 py-1.5 font-medium transition';
+        projectCards.forEach((card) => {
+          const match = filter === 'all' || card.dataset.category === filter;
+          card.classList.toggle('hidden', !match);
+        });
+      });
+    });
+
+    // =========================================================
+    // 5. PROJECT CASE-STUDY MODAL + KEYBOARD HANDLER
+    // =========================================================
+    // Add screenshot filenames to `image: ''` or GitHub links to `repo: ''` anytime
+    const PROJECT_DATA = {
+      'attendx': {
+        badge: 'Featured PWA',
+        title: 'AttendX',
+        image: '',
+        problem: 'Students needed a fast, offline-first way to track daily subject attendance without slow portals or backend logins.',
+        highlights: [
+          'Installable PWA with client-side persistence and sub-second load times.',
+          'Dynamic contextual progress rings, floating navigation pill, and swipe gestures.',
+          'Synchronized audio/haptic cues for crisp mobile usability.'
+        ],
+        stack: ['React', 'JavaScript', 'HTML5', 'CSS3', 'Google AI Studio', 'PWA'],
+        live: '',
+        repo: ''
+      },
+      'astro-drift': {
+        badge: 'Browser Game',
+        title: 'Astro-Drift',
+        image: '',
+        problem: 'Built an instant-load arcade survival game with zero external dependencies that feels responsive on both desktop and mobile.',
+        highlights: [
+          'Single-file HTML5 Canvas engine running a smooth 60 FPS game loop.',
+          'Procedural 8-bit sound synthesis powered by the Web Audio API.',
+          'Dynamic background palettes and haptic vibration feedback.'
+        ],
+        stack: ['HTML5 Canvas', 'JavaScript', 'Web Audio API'],
+        live: 'https://astro-drift.netlify.app',
+        repo: ''
+      },
+      'vex-studio': {
+        badge: 'Web Design & Build',
+        title: 'VEX Studio',
+        image: '',
+        problem: 'Designed a modern multi-section digital studio landing page focused on visual clarity, responsive layout, and fast static hosting.',
+        highlights: [
+          'Clean section hierarchy optimized for both desktop and mobile viewports.',
+          'Lightweight static build with zero framework overhead.',
+          'Continuously deployed on Netlify.'
+        ],
+        stack: ['HTML', 'CSS', 'JavaScript', 'Netlify'],
+        live: 'https://neelendra-dynamicweb-ver2.netlify.app',
+        repo: ''
+      },
+      'neo-pulse': {
+        badge: 'Interactive UI',
+        title: 'Neo-Pulse',
+        image: '',
+        problem: 'Turned dense RISC Architecture concepts into a visually engaging, scroll-driven web experience.',
+        highlights: [
+          'Hardware-accelerated Framer Motion scroll animations.',
+          'Modular Tailwind CSS layout built for smooth cross-device breakpoints.',
+          'Structured storytelling flow for technical documentation.'
+        ],
+        stack: ['React', 'Tailwind CSS', 'Framer Motion'],
+        live: '',
+        repo: ''
+      }
+    };
+
+    const pModal = document.getElementById('project-modal');
+    const pmBadge = document.getElementById('pm-badge');
+    const pmTitle = document.getElementById('pm-title');
+    const pmImageWrap = document.getElementById('pm-image-wrap');
+    const pmImage = document.getElementById('pm-image');
+    const pmProblem = document.getElementById('pm-problem');
+    const pmHighlights = document.getElementById('pm-highlights');
+    const pmStack = document.getElementById('pm-stack');
+    const pmLive = document.getElementById('pm-live');
+    const pmRepo = document.getElementById('pm-repo');
+    const pmRepoSoon = document.getElementById('pm-repo-soon');
+
+    function handleCardKey(e, key) {
+      if (e.target === e.currentTarget && (e.key === 'Enter' || e.key === ' ')) {
+        e.preventDefault();
+        openProjectModal(key);
+      }
+    }
+
+    function openProjectModal(key) {
+      const data = PROJECT_DATA[key];
+      if (!data) return;
+      pmBadge.textContent = data.badge;
+      pmTitle.textContent = data.title;
+      pmProblem.textContent = data.problem;
+      pmHighlights.innerHTML = data.highlights.map((item) => `<li>${item}</li>`).join('');
+      pmStack.innerHTML = data.stack.map((tech) => `<span class="pill rounded-full px-2.5 py-1">${tech}</span>`).join('');
+
+      if (data.image) {
+        pmImage.src = data.image;
+        pmImage.alt = `${data.title} screenshot`;
+        pmImageWrap.classList.remove('hidden');
+        pmImageWrap.onclick = () => openModal(data.image, `${data.title} — Preview`);
+        pmImage.onerror = () => pmImageWrap.classList.add('hidden');
+      } else {
+        pmImageWrap.classList.add('hidden');
+        pmImage.src = '';
+      }
+
+      if (data.live) {
+        pmLive.href = data.live;
+        pmLive.classList.remove('hidden');
+        pmLive.classList.add('inline-flex');
+      } else {
+        pmLive.classList.add('hidden');
+        pmLive.classList.remove('inline-flex');
+      }
+
+      if (data.repo) {
+        pmRepo.href = data.repo;
+        pmRepo.classList.remove('hidden');
+        pmRepo.classList.add('inline-flex');
+        pmRepoSoon.classList.add('hidden');
+      } else {
+        pmRepo.classList.add('hidden');
+        pmRepo.classList.remove('inline-flex');
+        pmRepoSoon.classList.remove('hidden');
+      }
+
+      pModal.classList.remove('hidden');
+      pModal.classList.add('flex');
+    }
+
+    function closeProjectModal() {
+      pModal.classList.add('hidden');
+      pModal.classList.remove('flex');
+    }
+
+    // =========================================================
+    // 6. CMD+K / CTRL+K COMMAND PALETTE
+    // =========================================================
+    const COMMANDS = [
+      { group: 'Navigate', label: 'Go to Projects', keywords: 'work portfolio apps', hint: '#projects', run: () => scrollToSection('projects') },
+      { group: 'Navigate', label: 'Go to Experience & Education', keywords: 'gsa svit hackathon', hint: '#experience', run: () => scrollToSection('experience') },
+      { group: 'Navigate', label: 'Go to Credentials', keywords: 'vertex credly badges skills', hint: '#credentials', run: () => scrollToSection('credentials') },
+      { group: 'Navigate', label: 'Go to Skills', keywords: 'python java react flutter', hint: '#skills', run: () => scrollToSection('skills') },
+      { group: 'Navigate', label: 'Go to Contact', keywords: 'email hire internship', hint: '#contact', run: () => scrollToSection('contact') },
+      { group: 'Actions', label: 'Copy Email Address', keywords: 'gmail contact clipboard', hint: 'Copy', run: () => copyEmail() },
+      { group: 'Actions', label: 'Download ATS Resume (PDF)', keywords: 'cv pdf resume', hint: 'PDF', run: () => { const a = document.createElement('a'); a.href = 'resume.pdf'; a.download = 'Neelendra_Neelam_SWE_AI_Resume.pdf'; a.click(); } },
+      { group: 'Actions', label: 'Toggle Light / Dark Theme', keywords: 'mode appearance theme', hint: 'Theme', run: () => toggleTheme() },
+      { group: 'Actions', label: 'Pulse Living Sparkles', keywords: 'morph animation gemini', hint: 'Sparkle', run: () => triggerSparkleBurst() },
+      { group: 'Projects', label: 'Inspect AttendX Case Study', keywords: 'pwa attendance app', hint: 'Case Study', run: () => openProjectModal('attendx') },
+      { group: 'Projects', label: 'Inspect Astro-Drift Case Study', keywords: 'game canvas arcade', hint: 'Case Study', run: () => openProjectModal('astro-drift') },
+      { group: 'Projects', label: 'Inspect VEX Studio Case Study', keywords: 'landing web netlify', hint: 'Case Study', run: () => openProjectModal('vex-studio') },
+      { group: 'Projects', label: 'Inspect Neo-Pulse Case Study', keywords: 'react risc framer', hint: 'Case Study', run: () => openProjectModal('neo-pulse') },
+      { group: 'Links', label: 'Open LinkedIn Profile', keywords: 'social network', hint: 'External', run: () => window.open('https://www.linkedin.com/in/neelendra-neelam', '_blank', 'noopener') },
+      { group: 'Links', label: 'Open GitHub (@Neelendra07)', keywords: 'code repos', hint: 'External', run: () => window.open('https://github.com/Neelendra07', '_blank', 'noopener') },
+      { group: 'Links', label: 'Open LeetCode Profile', keywords: 'dsa coding', hint: 'External', run: () => window.open('https://leetcode.com/u/Neelendra07/', '_blank', 'noopener') },
+      { group: 'Links', label: 'Open Google Skills Profile', keywords: 'cloud badges', hint: 'External', run: () => window.open('https://www.skills.google/public_profiles/aa91a0c7-afb6-4ae5-8833-231cf503085b', '_blank', 'noopener') },
+      { group: 'Links', label: 'View Vertex AI Credly Badge', keywords: 'credential google cloud', hint: 'External', run: () => window.open('https://www.credly.com/badges/c5465efc-cc68-4aa8-af7c-ee0696831c9d/public_url', '_blank', 'noopener') }
+    ];
+
+    const cmdOverlay = document.getElementById('cmd-overlay');
+    const cmdInput = document.getElementById('cmd-input');
+    const cmdList = document.getElementById('cmd-list');
+    let cmdFiltered = COMMANDS;
+    let cmdSelectedIndex = 0;
+
+    function scrollToSection(id) {
+      document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function renderCommands(query = '') {
+      const q = query.trim().toLowerCase();
+      cmdFiltered = q
+        ? COMMANDS.filter((c) => `${c.label} ${c.group} ${c.keywords}`.toLowerCase().includes(q))
+        : COMMANDS;
+      cmdSelectedIndex = 0;
+
+      if (!cmdFiltered.length) {
+        cmdList.innerHTML = `<div class="px-4 py-8 text-center text-xs text-muted">No matching commands for "${query}"</div>`;
+        return;
+      }
+
+      let html = '';
+      let lastGroup = '';
+      cmdFiltered.forEach((cmd, idx) => {
+        if (cmd.group !== lastGroup) {
+          lastGroup = cmd.group;
+          html += `<div class="px-3 pb-1 pt-2.5 text-[10px] font-semibold uppercase tracking-wider text-muted">${cmd.group}</div>`;
+        }
+        html += `
+          <button type="button" data-cmd-idx="${idx}" class="cmd-item ${idx === 0 ? 'selected' : ''} flex w-full items-center justify-between rounded-xl px-3 py-2.5 text-left text-sm text-main">
+            <span>${cmd.label}</span>
+            <span class="kbd-chip">${cmd.hint}</span>
+          </button>`;
+      });
+      cmdList.innerHTML = html;
+
+      cmdList.querySelectorAll('[data-cmd-idx]').forEach((btn) => {
+        btn.addEventListener('mouseenter', () => {
+          cmdSelectedIndex = Number(btn.dataset.cmdIdx);
+          updateCmdSelection();
+        });
+        btn.addEventListener('click', () => executeCmd(Number(btn.dataset.cmdIdx)));
+      });
+    }
+
+    function updateCmdSelection() {
+      const items = cmdList.querySelectorAll('[data-cmd-idx]');
+      items.forEach((el, i) => {
+        el.classList.toggle('selected', i === cmdSelectedIndex);
+        if (i === cmdSelectedIndex) el.scrollIntoView({ block: 'nearest' });
+      });
+    }
+
+    function executeCmd(index) {
+      const cmd = cmdFiltered[index];
+      if (!cmd) return;
+      closeCmdPalette();
+      cmd.run();
+    }
+
+    function openCmdPalette() {
+      cmdOverlay.classList.add('open');
+      cmdInput.value = '';
+      renderCommands('');
+      setTimeout(() => cmdInput.focus(), 40);
+    }
+
+    function closeCmdPalette() {
+      cmdOverlay.classList.remove('open');
+    }
+
+    cmdInput.addEventListener('input', (e) => renderCommands(e.target.value));
+    cmdInput.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowDown') {
+        e.preventDefault();
+        if (cmdFiltered.length) {
+          cmdSelectedIndex = (cmdSelectedIndex + 1) % cmdFiltered.length;
+          updateCmdSelection();
+        }
+      } else if (e.key === 'ArrowUp') {
+        e.preventDefault();
+        if (cmdFiltered.length) {
+          cmdSelectedIndex = (cmdSelectedIndex - 1 + cmdFiltered.length) % cmdFiltered.length;
+          updateCmdSelection();
+        }
+      } else if (e.key === 'Enter') {
+        e.preventDefault();
+        executeCmd(cmdSelectedIndex);
+      }
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        if (cmdOverlay.classList.contains('open')) closeCmdPalette();
+        else openCmdPalette();
+      } else if (e.key === 'Escape') {
+        closeCmdPalette();
+        closeModal();
+        closeProjectModal();
+        setDrawer(false);
+      }
+    });
+
+    // =========================================================
+    // 7. ATTENDX SIMULATOR, COPY EMAIL TOAST & LIGHTBOX
+    // =========================================================
+    const states = [
+      { pct: '85% Attendance', offset: 13, stroke: '#2563EB' },
+      { pct: '92% Attendance', offset: 7, stroke: '#10B981' },
+      { pct: '76% Attendance', offset: 21, stroke: '#7C3AED' },
+    ];
+    let stateIdx = 0;
+    function cycleAttendX() {
+      stateIdx = (stateIdx + 1) % states.length;
+      const s = states[stateIdx];
+      const ring = document.getElementById('attendx-ring');
+      ring.style.strokeDashoffset = s.offset;
+      ring.style.stroke = s.stroke;
+      document.getElementById('attendx-label').textContent = s.pct;
+    }
+
+    let toastTimer;
+    function copyEmail() {
+      navigator.clipboard?.writeText('neelamneelendra@gmail.com').catch(() => {});
+      const toast = document.getElementById('toast');
+      toast.classList.remove('opacity-0', 'translate-y-4');
+      toast.classList.add('opacity-100', 'translate-y-0');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('opacity-0', 'translate-y-4');
+        toast.classList.remove('opacity-100', 'translate-y-0');
+      }, 2400);
+    }
+
+    const modal = document.getElementById('image-modal');
+    const modalImg = document.getElementById('modal-img');
+    const modalCaption = document.getElementById('modal-caption');
+    function openModal(src, caption) {
+      modalImg.src = src;
+      modalImg.alt = caption;
+      modalCaption.textContent = caption;
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+    function closeModal() {
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      modalImg.src = '';
+    }
+  </script>
+</body>
+</html>
